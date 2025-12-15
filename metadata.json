@@ -1,0 +1,7 @@
+{
+  "name": "Aria AI Receptionist 2.0",
+  "description": "The world's #1 AI Receptionist. Automate calls, appointments, and CRM updates 24/7.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
